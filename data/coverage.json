@@ -1,8 +1,8 @@
 {
  "wallet": "0x00731cd9e0bc7cad1b54f85187b09b942cd3be04",
  "rpc": "https://rpc.mainnet.chain.robinhood.com",
- "at": "2026-11-29T14:37:53.999Z",
- "lastRecordSeq": 11963,
+ "at": "2026-11-29T22:38:00.732Z",
+ "lastRecordSeq": 12093,
  "total": 927,
  "explainedTx": 353,
  "explainedBatch": 564,
