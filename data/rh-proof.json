@@ -4,7 +4,7 @@
  "agentWallet": "0x00731cd9e0bc7cad1b54f85187b09b942cd3be04",
  "explorerTx": "https://robinhoodchain.blockscout.com/tx/",
  "counts": {
-  "verified": 344,
+  "verified": 345,
   "not_on_rh": 11
  },
  "results": [
@@ -4566,6 +4566,19 @@
    "block": 121588117,
    "blockTime": "2026-11-23T17:34:02.000Z",
    "lagSec": 6,
+   "to": "0x8f3ea5d1333971f38026e04747d985748385f645"
+  },
+  {
+   "seq": 11828,
+   "tx": "0xfb3a0ded0901665db58b315be06cc2005694a28b766ff8b112284c92353b9f80",
+   "chain": null,
+   "what": "flock_reinvest",
+   "result": "verified",
+   "from": "0x00731cd9e0bc7cad1b54f85187b09b942cd3be04",
+   "status": 1,
+   "block": 125553307,
+   "blockTime": "2026-11-29T06:17:46.000Z",
+   "lagSec": 5,
    "to": "0x8f3ea5d1333971f38026e04747d985748385f645"
   }
  ]
