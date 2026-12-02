@@ -7,12 +7,12 @@
   "every": 256,
   "hourly": true
  },
- "records": 12911,
- "recordsSha256": "c14fe8ccc58c3b8dd75262fb0226249c8769b422e6fb7bbcf157347845f686d3",
+ "records": 13023,
+ "recordsSha256": "331922e222013aa9677afe461d851a2a97781ea7653730d0624144c4a4615bb5",
  "final": {
-  "seq": 12911,
-  "t": "2026-12-01T22:36:59.315Z",
-  "head": "328a16ead22565aa0fc6424e986c22edd46eaf39aaccf6ffe4d6a5e25254625b"
+  "seq": 13023,
+  "t": "2026-12-02T06:30:43.165Z",
+  "head": "0ae03842d2dc749e7e4c0903a35b0315d6edf322aceb9fd5669ce543f63f7861"
  },
  "checkpoints": [
   {
@@ -5515,6 +5515,54 @@
    "seq": 12903,
    "t": "2026-12-01T21:56:54.461Z",
    "head": "43adb3c8cbff89316e573cb118e047b6114c22f5a57f061377ad47a18007dc41",
+   "why": "hour"
+  },
+  {
+   "seq": 12920,
+   "t": "2026-12-01T22:57:03.329Z",
+   "head": "3f614d67d6d386d870256cd38cb290a8f7f21f4b3e09670c091f447bd8c09315",
+   "why": "hour"
+  },
+  {
+   "seq": 12938,
+   "t": "2026-12-01T23:57:10.114Z",
+   "head": "199076721ead2097a714198db339ecb5072a9f1426ee0c5d86a56a432d96a57d",
+   "why": "hour"
+  },
+  {
+   "seq": 12953,
+   "t": "2026-12-02T00:57:16.256Z",
+   "head": "7f5991242fab82f0dc2f9c4aaaea3bcd9c3666ba89dc87937f2205c12467cf26",
+   "why": "hour"
+  },
+  {
+   "seq": 12965,
+   "t": "2026-12-02T01:57:22.229Z",
+   "head": "ea70305cb4adb44606584ab0b4d102de67ce9aca6c84e4fa5e95067d8dbe6951",
+   "why": "hour"
+  },
+  {
+   "seq": 12977,
+   "t": "2026-12-02T02:57:28.202Z",
+   "head": "cc35ced69e64f89dc1b2fef74df766343dee196e8c8ccbdfc343451be8adfad9",
+   "why": "hour"
+  },
+  {
+   "seq": 12989,
+   "t": "2026-12-02T03:57:33.912Z",
+   "head": "bdb7e09cff3bc9348c17d02e9270f83a72be6f4159903f38ca0c769baf71e43c",
+   "why": "hour"
+  },
+  {
+   "seq": 13001,
+   "t": "2026-12-02T04:57:37.735Z",
+   "head": "394c1db7da751b5ff5c54364aa5624a7fe7ea203bfc8db4dcb64e636901f38a7",
+   "why": "hour"
+  },
+  {
+   "seq": 13013,
+   "t": "2026-12-02T05:57:43.192Z",
+   "head": "5a005d0bd4e4308b8fd0c91575fbab0f997ac596c9cf7a7747b5bdb9a1e778ab",
    "why": "hour"
   }
  ]
