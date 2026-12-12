@@ -2,14 +2,14 @@
  "filterVersion": "blackbox-filter-v2",
  "source": {
   "name": "ledger.jsonl",
-  "linesRead": 37206,
-  "bytesRead": 9413641,
-  "sha256": "b88428c4468a42d70e25f120c8c29442245c185eca428e11195a3d591d6b6ea4",
+  "linesRead": 37207,
+  "bytesRead": 9413815,
+  "sha256": "d5fbc0d35c685bf2cc508b766a31e410fbe7a81165d00b82402759578df85996",
   "note": "sha256 of the first linesRead complete lines of the source ledger, newlines included"
  },
- "records": 16349,
+ "records": 16350,
  "firstT": "2026-10-26T13:23:26.146Z",
- "lastT": "2026-12-12T22:29:38.199Z",
+ "lastT": "2026-12-12T22:34:38.877Z",
  "txRecords": 363,
  "dropped": 20857,
  "droppedByReason": {
@@ -26,7 +26,7 @@
   "money": 1230,
   "paper": 579,
   "refusal": 367,
-  "sim": 12247,
+  "sim": 12248,
   "unclassified": 299
  },
  "keptByEngineType": {
@@ -65,7 +65,7 @@
   "dreamdex|paper": 94,
   "fire|fire_refused": 14,
   "flock|flock_err": 25,
-  "flock|flock_sim": 12215,
+  "flock|flock_sim": 12216,
   "flock|flock_skip": 183,
   "flock|live": 290,
   "freecall|live": 1,
