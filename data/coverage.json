@@ -1,12 +1,12 @@
 {
  "wallet": "0x00731cd9e0bc7cad1b54f85187b09b942cd3be04",
  "rpc": "https://rpc.mainnet.chain.robinhood.com",
- "at": "2026-12-13T06:40:54.232Z",
- "lastRecordSeq": 16447,
- "total": 927,
+ "at": "2026-12-13T14:39:07.632Z",
+ "lastRecordSeq": 16551,
+ "total": 931,
  "explainedTx": 353,
  "explainedBatch": 564,
- "unexplained": 10,
+ "unexplained": 14,
  "gaps": [
   {
    "from": 0,
@@ -77,6 +77,13 @@
    "n": 1,
    "prevKnownNonce": 689,
    "nextKnownNonce": 691
+  },
+  {
+   "from": 927,
+   "to": 930,
+   "n": 4,
+   "prevKnownNonce": 926,
+   "nextKnownNonce": null
   }
  ]
 }
