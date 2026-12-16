@@ -7,12 +7,12 @@
   "every": 256,
   "hourly": true
  },
- "records": 17632,
- "recordsSha256": "29248f95bfe58a5d8de98d4330c5f2f09dde7930997db3625ebca9c85a4fee13",
+ "records": 17742,
+ "recordsSha256": "18640deaaa65b2498864e1c7327050dc0d9ed6a42accf3bff5343724fb2b4361",
  "final": {
-  "seq": 17632,
-  "t": "2026-12-16T14:26:36.670Z",
-  "head": "e1e7ad47d1638aafd0db2f01843d8237ac4f99138dd106f40c3ae52810ebe457"
+  "seq": 17742,
+  "t": "2026-12-16T22:27:39.478Z",
+  "head": "5fe4189b22e0f3efc7e2e99cc11fbf4123bfb232873677f6a686ab8585a5d79a"
  },
  "checkpoints": [
   {
@@ -7735,6 +7735,60 @@
    "seq": 17626,
    "t": "2026-12-16T13:56:32.866Z",
    "head": "c85b0f7444bbc7b32286d64ef27834bdb6eed147a0b7cecbb6f4bb5c99210aa4",
+   "why": "hour"
+  },
+  {
+   "seq": 17640,
+   "t": "2026-12-16T14:56:41.137Z",
+   "head": "6b44dfadfb7be8ecd9826665b5c8b9d9563697bc53d1b6761ca13b8a8f3af6e8",
+   "why": "hour"
+  },
+  {
+   "seq": 17655,
+   "t": "2026-12-16T15:56:48.832Z",
+   "head": "5200edd37ec68be88b14d3d70e82ca76f145201e490f6b0d961c8b61fbb11f2f",
+   "why": "hour"
+  },
+  {
+   "seq": 17664,
+   "t": "2026-12-16T16:26:52.604Z",
+   "head": "80d041bd73e02ab3c4ae0854f646ce347812e509849b15e2449a43dd772caa7f",
+   "why": "count"
+  },
+  {
+   "seq": 17670,
+   "t": "2026-12-16T16:56:56.344Z",
+   "head": "6ed1212141f187f43aac5ca451cab8099e46acb4ace8678bd13f145b289bde98",
+   "why": "hour"
+  },
+  {
+   "seq": 17682,
+   "t": "2026-12-16T17:57:04.423Z",
+   "head": "cd30a5a575ad4b6741fbbef574b4ce144712ba3551a8e2cd3903a97173ae8b9b",
+   "why": "hour"
+  },
+  {
+   "seq": 17694,
+   "t": "2026-12-16T18:57:12.762Z",
+   "head": "17a5a25bc6b2635cf5dc403f5cc40af1919e9ed95ad8f4e86636871d23edde86",
+   "why": "hour"
+  },
+  {
+   "seq": 17706,
+   "t": "2026-12-16T19:57:20.861Z",
+   "head": "54a79312d6a639b1fef2320fef53a98b0c260f28b6360258abc834fd35646854",
+   "why": "hour"
+  },
+  {
+   "seq": 17721,
+   "t": "2026-12-16T20:57:28.643Z",
+   "head": "3cc422ae26071a4dc7cbb240f4fa733b054f2f88192dd84bcb4bcdc77eff575a",
+   "why": "hour"
+  },
+  {
+   "seq": 17736,
+   "t": "2026-12-16T21:57:36.381Z",
+   "head": "60a0e07e4854ac73db2340521a615c834eb46ccb2312b4745cc1689e94445fa3",
    "why": "hour"
   }
  ]
